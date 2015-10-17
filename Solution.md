@@ -65,3 +65,15 @@ This lines are here to prevent you from accidentally seen the solution.
 
 3
 * Adding fortuneTeller.WillIMarryARichPerson() will throw a StackOverflowException, there is no way of recovering from that, the only way to void it is to fix the code, a return false in the function will do. The point is, it is, it might be justified to put a try catch over the whole main function, but even then some exceptions might put the application in a really unstable situation.
+
+***
+
+4
+* An empty name passed to the class FortuneCookie throws an ArgumentException, the main function should check for the string length and ask again to the user. 
+* Avoid using exceptions as part of the code flow, in this case avoid catching the exception in order to show the message and asking again. 
+* ArgumentException is a development exception, it is there for the developer to see and fix the program. 
+* Bonus points to who points out that the exception thrown by FortuneCookie should be an ArgumentNullException if the parameter is null, always throw the most specific exception, there is no need to be that meticulous always.
+* Using a checker for such situations might be a good idea, see CheckExtensions.
+
+
+
