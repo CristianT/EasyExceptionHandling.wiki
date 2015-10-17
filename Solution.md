@@ -6,6 +6,16 @@ This is the solution to the proposed exercise, if you want to learn something fr
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 If you want to see the solution scroll down.
 <br>
 <br>
@@ -13,7 +23,20 @@ If you want to see the solution scroll down.
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 This lines are here to prevent you from accidentally seen the solution.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
