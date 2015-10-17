@@ -67,7 +67,9 @@ This lines are here to prevent you from accidentally seen the solution.
 ***
 
 3
-* Adding fortuneTeller.WillIMarryARichPerson() will throw a StackOverflowException, there is no way of recovering from that, the only way to void it is to fix the code, a return false in the function will do. The point is, it is, it might be justified to put a try catch over the whole main function, but even then some exceptions might put the application in a really unstable situation.
+* Adding fortuneTeller.WillIMarryARichPerson() will throw a StackOverflowException, there is no way of recovering from that, the only way to void it is to fix the code.
+* A return false in the function will do.
+* The point is, it might be justified to put a try catch over the whole main function to finish gracefully, but even then some exceptions might put the application in a really unstable situation.
 
 ***
 
