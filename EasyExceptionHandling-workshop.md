@@ -10,7 +10,7 @@ Open the class EnumerableExtension, analyze it and try to enhance it.
 2<br>
 Run the application, enter the name several times, until a BadLuckException is thrown.<br>
 Analyze BadLuckException class, it is good example of custom exception.<br>
-Analyze Program.SetUpExceptionHandling, it is an example of last <br>
+Analyze Program.SetUpExceptionHandling.<br>
 Analyze Program.Main function, then analyze FortuneCookie.TellMeMyFortune, avoid the application from closing with an unhandled exception.
 
 ***
