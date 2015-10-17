@@ -53,7 +53,7 @@ This lines are here to prevent you from accidentally seen the solution.
 1
 * Create a builder method to throw the exception
 * Throw an ArgumentNullException. Throw always the most specific exception possible.
-
+* Bonus point to anyone who sees that PickRandom needs a check to be not empty or the Single function will fail.
 ***
 
 2
