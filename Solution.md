@@ -59,7 +59,8 @@ This lines are here to prevent you from accidentally seen the solution.
 2
 * Custom exceptions name should end with 'Exception' and inherit from Exception, have an empty constructor, one with a message and one with a message and an inner exception, all constructors should call the base constructor.
 * AppDomain.CurrentDomain.UnhandledException is the last line of defense when a exception happens, but it cannot prevent from the exception to continue being propagated.
-* Catch a BadLuckException, it is discouraged to catch the exception in FortuneCookie.TellMeMyFortune, also, always catch the most specific exception.
+* Catch a BadLuckException, it is discouraged to catch the exception in FortuneCookie.TellMeMyFortune, always catch in the outter escope possible.
+* Catch BadLuckException, always catch the most specific exception.
 
 ***
 
