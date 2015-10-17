@@ -72,7 +72,8 @@ This lines are here to prevent you from accidentally seen the solution.
 * An empty name passed to the class FortuneCookie throws an ArgumentException, the main function should check for the string length and ask again to the user. 
 * Avoid using exceptions as part of the code flow, in this case avoid catching the exception in order to show the message and asking again. 
 * ArgumentException is a development exception, it is there for the developer to see and fix the program. 
-* Bonus points to anyone who sees that the exception thrown by FortuneCookie should be an ArgumentNullException if the parameter is null, always throw the most specific exception, there is no need to be always that meticulous but it can help better troubleshoot problems.
+* Bonus points to anyone who sees that the exception thrown by FortuneCookie should be an ArgumentNullException if the parameter is null, always throw the most specific exception, there is no need to be always that meticulous but it can help better troubleshoot problems during development. 
+* There was actually a failing test to help finding it out.
 * Using a checker for such situations might be a good idea, see CheckExtensions.
 
 
