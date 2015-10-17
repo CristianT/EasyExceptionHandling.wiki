@@ -5,6 +5,6 @@ To start the exercise download the code, open the solution with Visual Studio an
 2- Run the application, enter the name several times, until a BadLuckException is thrown.
 * Analyze BadLuckException class, it is good example of custom exception.
 * Analyze Program.SetUpExceptionHandling, it is an example of last 
-* Analyze Program.Main function, then analyze FortuneCookie.TellMeMyFortune, avoid the application from closing with an unhandled exception.
+* Analyze Program.Main function, then analyze FortuneCookie.TellMeMyFortune, avoid the application from closing with an unhandled exception.<br>
 3- Add the feature of predicting if the user is going to marry a rich person fortuneTeller.WillIMarryARichPerson(). Analyze the execution result, avoid an exception to be thrown out of the application.<br>
 4- Run the application and enter an empty name, redesign the program to be more usable.
