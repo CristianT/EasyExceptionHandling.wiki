@@ -63,7 +63,7 @@ This lines are here to prevent you from accidentally seen the solution.
 * Sometimes the function TellMeMyFortune cannot perform the operation it was designed for, that is why there is an exception.
 * Catch a BadLuckException in the main function and inform the user, continue the execution or repeat the question, as preferred.
 * It is discouraged to catch the exception in FortuneCookie.TellMeMyFortune, always catch in the outter escope possible.
-* Catch BadLuckException, always catch the most specific exception.
+* Catch BadLuckException, not Exception, always catch the most specific exception.
 
 ***
 
